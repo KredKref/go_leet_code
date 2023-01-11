@@ -56,3 +56,57 @@ func Test168_convertToTitle(t *testing.T) {
 	r := convertToTitle(27)
 	fmt.Println(r)
 }
+func Test171_titleToNumber(t *testing.T) {
+	r := titleToNumber("AB")
+	fmt.Println(r)
+}
+func Test190_reverseBits(t *testing.T) {
+	r := reverseBits(0b_11111111111111111111111111111101)
+	fmt.Println(r)
+}
+func Test202_isHappy(t *testing.T) {
+	r := isHappy(116)
+	fmt.Println(r)
+}
+
+func Test225_MyStatck(t *testing.T) {
+	stack := Constructor()
+	stack.Push(1)
+	v := stack.Pop()
+	fmt.Println(v)
+
+	stack.Push(2)
+	v = stack.Top()
+
+	fmt.Println(v)
+}
+func Test232_MyQueue(t *testing.T) {
+	queue := ConstructorQueue()
+	queue.Push(1)
+	queue.Push(2)
+	queue.Push(3)
+	queue.Push(4)
+	v := queue.Pop()
+	fmt.Println(v)
+	queue.Push(5)
+	v = queue.Pop()
+	fmt.Println(v)
+	v = queue.Pop()
+	fmt.Println(v)
+	v = queue.Pop()
+	fmt.Println(v)
+	v = queue.Pop()
+	fmt.Println(v)
+}
+
+func Test257_binaryTreePaths(t *testing.T) {
+	root := TreeNode{Val: 1}
+	n1 := TreeNode{Val: 2}
+	n2 := TreeNode{Val: 3}
+	n3 := TreeNode{Val: 5}
+	root.Left = &n1
+	root.Right = &n2
+	n1.Right = &n3
+	paths := binaryTreePaths(&root)
+	fmt.Println(paths)
+}
