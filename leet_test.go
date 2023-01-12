@@ -110,3 +110,22 @@ func Test257_binaryTreePaths(t *testing.T) {
 	paths := binaryTreePaths(&root)
 	fmt.Println(paths)
 }
+
+func Test268_missingNumber2(t *testing.T) {
+	missingNumber2([]int{9, 6, 4, 2, 3, 5, 7, 0, 1})
+}
+func Test278_firstBadVersion(t *testing.T) {
+	r := firstBadVersion(3)
+	fmt.Println(r)
+}
+
+func Test283_moveZeroes(t *testing.T) {
+	arr := []int{-58305, -22022, 0, 0, 0, 0, 0, -76070, 42820, 48119, 0, 95708, -91393, 60044, 0, -34562, 0, -88974}
+	moveZeroes(arr)
+	fmt.Println(arr)
+}
+func Test290_wordPattern(t *testing.T) {
+	r := wordPattern("abca", "dog cat fish dog")
+
+	fmt.Println(r)
+}
