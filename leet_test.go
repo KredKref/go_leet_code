@@ -129,3 +129,8 @@ func Test290_wordPattern(t *testing.T) {
 
 	fmt.Println(r)
 }
+func Test345_reverseVowels(t *testing.T) {
+	r := reverseVowels("leetcode")
+
+	fmt.Println(r)
+}
