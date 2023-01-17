@@ -134,3 +134,57 @@ func Test345_reverseVowels(t *testing.T) {
 
 	fmt.Println(r)
 }
+func Test374_guessNumber(t *testing.T) {
+	r := guessNumber(100)
+
+	fmt.Println(r)
+}
+func Test383_canConstruct(t *testing.T) {
+	r := canConstruct("", "")
+
+	fmt.Println(r)
+}
+
+func Test387_firstUniqChar(t *testing.T) {
+	r := firstUniqChar("aabb")
+
+	fmt.Println(r)
+}
+func Test392_isSubsequence(t *testing.T) {
+	r := isSubsequence("aaaaaa", "bbaaaa")
+
+	fmt.Println(r)
+}
+func Test401_readBinaryWatch(t *testing.T) {
+	r := readBinaryWatch(8)
+
+	fmt.Println(r)
+}
+
+func Test_Dfs(t *testing.T) {
+	arr := make([]string, 0)
+	dfs(0, 0, 1, "", &arr)
+	for _, s := range arr {
+		fmt.Println(s)
+	}
+}
+
+func Test_dfsNum(t *testing.T) {
+	arr := make([]string, 0)
+	dfsNum(0, 0, 1, "", &arr)
+	for _, s := range arr {
+		fmt.Println(s)
+	}
+}
+func Test_234(t *testing.T) {
+	fmt.Printf("%b\n", 1^0x_FF_FF_FF_FF) //1111 1111 1111 1111 1111 1111 1111 1110
+	fmt.Printf("%d\n", 1^0x_FF_FF_FF_FF)
+	fmt.Printf("%d\n", uint32(0x_FF_FF_FF_FF))
+	var x int32 = -1
+	fmt.Printf("%d\n", uint32(x))
+	fmt.Printf("%b", -34)
+}
+func Test_toHex(t *testing.T) {
+	r := toHex(-1)
+	fmt.Println(r)
+}
