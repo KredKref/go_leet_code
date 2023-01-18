@@ -188,3 +188,19 @@ func Test_toHex(t *testing.T) {
 	r := toHex(-1)
 	fmt.Println(r)
 }
+func Test_thirdMax(t *testing.T) {
+	r := thirdMax([]int{1, 2, -2147483648})
+	fmt.Println(r)
+}
+func Test_addStrings(t *testing.T) {
+	r := addStrings("9", "9")
+	fmt.Println(r)
+}
+func Test_countSegments(t *testing.T) {
+	r := countSegments("   Hello, my name is John    ")
+	fmt.Println(r)
+}
+func Test_findContentChildren(t *testing.T) {
+	r := findContentChildren([]int{10, 9, 8, 7}, []int{5, 6, 7, 8})
+	fmt.Println(r)
+}
